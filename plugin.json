@@ -1,24 +1,12 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "codex-falstad-circuit",
+  "name": "agy-falstad-circuit",
+  "displayName": "Falstad Circuit",
   "version": "1.0.0",
-  "description": "Falstad CircuitJS1 circuit drawing and simulation workspace for Codex",
-  "extensions": {
-    "com.openai": {
-      "name": "codex-falstad-circuit",
-      "version": "1.0.0",
-      "description": "Falstad CircuitJS1 circuit drawing and simulation workspace for Codex",
-      "author": {
-        "name": "Local DSH adaptation"
-      },
-      "license": "GPL-2.0-or-later",
-      "skills": "./skills/",
-      "mcpServers": "./.mcp.json",
-      "interface": {
-        "displayName": "Codex Falstad Circuit",
-        "shortDescription": "Codex adaptation of Codex Falstad Circuit",
-        "category": "Productivity"
-      }
-    }
-  }
+  "description": "Falstad CircuitJS1 circuit drawing, schematic export (PNG/SVG), and transient simulation.",
+  "author": "Local DSH adaptation",
+  "suggestedPrompts": [
+    "Draw an RC low-pass filter schematic and export PNG and SVG",
+    "Simulate the circuit and measure node voltages and transient waveform",
+    "Export a Falstad share link for this voltage divider circuit"
+  ]
 }

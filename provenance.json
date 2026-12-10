@@ -1,7 +1,0 @@
-{
-  "sourceFolder": "falstad-circuit",
-  "sourcePackage": "dsh-plugin-falstad-circuit",
-  "sourceVersion": "0.1.0",
-  "adapterVersion": "1.0.0",
-  "notes": "Requires Chrome, Chromium, or Edge. The CircuitJS web application is bundled. The DSH workspace panel is replaced by exported files and Falstad share links."
-}

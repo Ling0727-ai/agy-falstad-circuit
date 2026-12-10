@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agy-falstad-circuit": {
+      "command": "node",
+      "args": [
+        "./runtime/server.mjs"
+      ]
+    }
+  }
+}

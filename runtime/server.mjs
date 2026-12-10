@@ -1,4 +1,4 @@
-import { createRequire as __createRequire } from 'node:module'; const require = __createRequire(import.meta.url);
+﻿import { createRequire as __createRequire } from 'node:module'; const require = __createRequire(import.meta.url);
 var __create = Object.create;
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
@@ -10997,7 +10997,7 @@ var SimulatorSession = class {
 var Config = import_schemastery.default.object({
   switchPosition: import_schemastery.default.number().min(0).max(1).step(1).default(BUILDER_DEFAULTS.switchPosition).description("Position of a switch that does not name one: 1 open, 0 closed.")
 });
-var SKILL_URL = new URL("../skills/codex-falstad-circuit/SKILL.md", import.meta.url);
+var SKILL_URL = new URL("../skills/falstad-circuit/SKILL.md", import.meta.url);
 var SKILL_CONTENT = readFileSync(SKILL_URL, "utf8").replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/u, "");
 var SHARE_BASE = "https://www.falstad.com/circuit/circuitjs.html";
 var WEBAPP_ROUTE = "/falstad-circuit/webapp";
@@ -11239,7 +11239,7 @@ function apply(ctx, config3 = {}) {
     whenToUse: "When the user asks to draw or export an electronic circuit schematic, or to simulate one and read voltages, currents, or waveforms.",
     source: "bundled",
     path: fileURLToPath2(SKILL_URL),
-    resourceBase: { kind: "directory", path: fileURLToPath2(new URL("../skills/codex-falstad-circuit/", import.meta.url)) },
+    resourceBase: { kind: "directory", path: fileURLToPath2(new URL("../skills/falstad-circuit/", import.meta.url)) },
     content: SKILL_CONTENT
   });
   ctx.tools.register(defineTool({

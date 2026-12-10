@@ -1,5 +1,5 @@
----
-name: codex-falstad-circuit
+﻿---
+name: falstad-circuit
 description: |
   用 Falstad CircuitJS1 绘制、导出并仿真电路图：原理图 PNG/SVG、节点电压、支路电流、
   瞬态波形与 falstad.com 分享链接。Use when the user asks to draw or export an electronic
@@ -235,7 +235,7 @@ schematic is the deliverable, mention the PNG (for documents) and the SVG (for
 scaling). Include the `share_url` when the user may want to open and edit the
 circuit in a browser.
 
-## Codex adapter
+## Antigravity adapter
 
 Tools are exposed by this plugin's bundled local MCP server. Tool names may have a server namespace; discover them by their suffix. Requires Chrome, Chromium, or Edge. The CircuitJS web application is bundled. The DSH workspace panel is replaced by exported files and Falstad share links.
 
